@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<html lang="id" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>suryaism — Adhimukti Surya Anindyajati | Web Developer Freelance Indonesia</title>
+  <title>suryaism — Adhimukti Surya Anindyajati | Web Developer Freelance</title>
   <meta name="description" content="suryaism (Adhimukti Surya Anindyajati): web developer freelance di Karanganyar, Jawa Tengah. Sistem informasi, integrasi API, dan aplikasi web — dari sistem akademik kampus (SIAKAD, PDDikti, KKN) hingga web profil dan aplikasi bisnis.">
   <meta name="author" content="Adhimukti Surya Anindyajati">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://suryaism.my.id/">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#141619">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="suryaism">
@@ -26,8 +26,8 @@
   <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=12">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css?v=15">
 
   <script type="application/ld+json">
   {
@@ -51,10 +51,10 @@
         "jobTitle": "Web Developer",
         "url": "https://suryaism.my.id/",
         "image": "https://suryaism.my.id/assets/img/avatar.png",
-        "email": "mailto:suryaism07@gmail.com",
+        "email": "mailto:miracle@suryaism.my.id",
         "address": { "@type": "PostalAddress", "addressLocality": "Karanganyar", "addressRegion": "Jawa Tengah", "addressCountry": "ID" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Sebelas Maret" },
-        "sameAs": ["https://www.instagram.com/_suryaism", "https://www.facebook.com/suryaDragn", "https://t.me/suryaisme"],
+        "sameAs": ["https://www.instagram.com/_suryaism", "https://www.facebook.com/suryaDragn", "https://t.me/suryaisme", "https://utopiacodelabs.my.id"],
         "knowsAbout": ["PHP", "Yii2", "Laravel", "JavaScript", "TypeScript", "Python", "REST API", "Docker", "SAML SSO", "Sistem Informasi Akademik"]
       }
     ]
@@ -65,8 +65,12 @@
   <a class="skip" href="#main" data-i18n="k171">Lewati ke konten</a>
 
   <header class="nav" data-nav>
+    <div class="progress-bar" data-progress aria-hidden="true"></div>
     <div class="wrap nav-inner">
-      <a class="brand" href="#top" aria-label="Beranda"><span class="brand-mark">S</span><span class="brand-name">suryaism</span></a>
+      <a class="brand" href="#top" aria-label="Beranda">
+        <span class="brand-mark">S</span>
+        <span class="brand-name">surya<b>ism</b></span>
+      </a>
       <nav class="menu" id="menu" aria-label="Navigasi utama" data-i18n-aria="a1">
         <a href="#layanan" data-i18n="k001">Layanan</a>
         <a href="#proyek" data-i18n="k002">Proyek</a>
@@ -77,76 +81,153 @@
       </nav>
       <div class="nav-actions">
         <button class="lang" type="button" role="switch" aria-checked="false" aria-label="Bahasa / Language: Indonesia" data-lang-toggle><span class="lang-opt" aria-hidden="true">ID</span><span class="lang-opt" aria-hidden="true">EN</span><span class="lang-knob" aria-hidden="true"></span></button>
-        <button class="icon-btn" type="button" data-theme-toggle aria-label="Ganti tema terang/gelap" data-i18n-aria="a2"><span aria-hidden="true" data-theme-icon>☾</span></button>
-        <a class="btn btn-small btn-primary" href="https://t.me/suryaisme" target="_blank" rel="noopener" data-i18n="k006">Diskusi proyek</a>
-        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Buka menu" data-i18n-aria="a3" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰</span></button>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Ganti tema terang/gelap" data-i18n-aria="a2">
+          <svg class="theme-svg theme-svg-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="theme-svg theme-svg-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+        </button>
+        <a class="btn btn-small btn-ink" href="https://t.me/suryaisme" target="_blank" rel="noopener">
+          <span data-i18n="k006">Diskusi proyek</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Buka menu" data-i18n-aria="a3" aria-expanded="false" aria-controls="menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO -->
+    <!-- HERO (Deep Warm Charcoal Anchor — Khas Suryaism) -->
     <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-dots"></div>
+      </div>
       <div class="wrap hero-grid">
         <div class="hero-copy reveal">
-          <p class="badge"><span class="dot" aria-hidden="true"></span> <span data-i18n="k172">Terbuka untuk proyek freelance</span></p>
-          <h1 data-i18n="k007">Web developer yang terbiasa membangun <span class="grad">sistem yang benar-benar dipakai.</span></h1>
+          <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span> <span data-i18n="k172">Terbuka untuk proyek freelance</span></p>
+          <h1 data-i18n="k007">Web developer yang membangun sistem yang <span class="serif-accent">benar-benar dipakai.</span></h1>
           <p class="lead" data-i18n="k008">Saya <strong>Adhimukti Surya Anindyajati</strong> (suryaism) — web developer di Karanganyar, Jawa Tengah. Sehari-hari merawat dan mengembangkan sistem akademik skala kampus; di luar itu saya membuat web profil, aplikasi bisnis, dan integrasi API untuk klien. Rapi, terdokumentasi, dan siap dipakai.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#kontak" data-i18n="k009">Mulai diskusi proyek</a>
-            <a class="btn btn-ghost" href="#proyek" data-i18n="k010">Lihat proyek</a>
+            <a class="btn btn-accent" href="#kontak"><span data-i18n="k009">Mulai diskusi proyek</span> <span aria-hidden="true">→</span></a>
+            <a class="btn btn-dark-ghost" href="#proyek"><span data-i18n="k010">Lihat proyek</span></a>
           </div>
           <ul class="trust" aria-label="Ringkasan">
             <li data-i18n="k011">Lulusan DIII Teknik Informatika UNS</li>
             <li data-i18n="k012">Respon cepat via Telegram</li>
-            <li data-i18n="k013">Remote ke seluruh Indonesia</li>
+            <li data-i18n="k013">Remote · Indonesia &amp; global</li>
           </ul>
         </div>
-        <div class="hero-card reveal">
-          <div class="avatar-ring"><img src="./assets/img/avatar.png" alt="Foto profil Adhimukti Surya Anindyajati (suryaism), web developer" width="220" height="220" data-i18n-alt="alt1"></div>
-          <div class="float-card fc-1" aria-hidden="true"><b data-i18n="k014">PHP · Yii2 · Laravel</b><span data-i18n="k015">backend &amp; sistem informasi</span></div>
-          <div class="float-card fc-2" aria-hidden="true"><b data-i18n="k016">REST API · SSO · Feeder</b><span data-i18n="k017">integrasi sistem</span></div>
-          <div class="float-card fc-3" aria-hidden="true"><b data-i18n="k018">Docker · CI · Dokumentasi</b><span data-i18n="k019">deploy yang rapi</span></div>
-        </div>
+
+        <!-- Personal Engineer Dossier Card (Clean, Upright, Precisely Aligned) -->
+        <aside class="dossier reveal" aria-label="Ringkasan profil">
+          <div class="dossier-head">
+            <div class="dossier-avatar">
+              <img src="./assets/img/avatar.png" alt="Foto profil Adhimukti Surya Anindyajati (suryaism), web developer" width="72" height="72" data-i18n-alt="alt1">
+            </div>
+            <div class="dossier-id">
+              <strong>Adhimukti Surya</strong>
+              <span class="dossier-handle">@suryaism · Web Developer</span>
+            </div>
+          </div>
+
+          <div class="dossier-sep" aria-hidden="true"></div>
+
+          <ul class="dossier-list">
+            <li>
+              <span class="dossier-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+              <div>
+                <b data-i18n="k014">PHP · Yii2 · Laravel</b>
+                <span data-i18n="k015">backend &amp; sistem informasi</span>
+              </div>
+            </li>
+            <li>
+              <span class="dossier-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+              <div>
+                <b data-i18n="k016">REST API · SSO · Feeder</b>
+                <span data-i18n="k017">integrasi sistem</span>
+              </div>
+            </li>
+            <li>
+              <span class="dossier-ico" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m7 9 3 3-3 3"/><line x1="13" y1="15" x2="17" y2="15"/></svg></span>
+              <div>
+                <b data-i18n="k018">Docker · CI · Dokumentasi</b>
+                <span data-i18n="k019">deploy yang rapi</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="dossier-foot">
+            <span class="dossier-loc">Karanganyar, ID</span>
+            <span class="dossier-pill">965+ commits · UNS</span>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- STATS -->
+    <!-- STATS STRIP (Warm Sand) -->
     <section class="stats" aria-label="Angka singkat">
       <div class="wrap stats-grid">
-        <div class="stat"><b data-count="965" data-suffix="+">0</b><span data-i18n="k020">commit di repositori produksi kampus (GitLab UNS)</span></div>
-        <div class="stat"><b data-count="7">0</b><span data-i18n="k021">sistem kampus yang saya kembangkan</span></div>
-        <div class="stat"><b data-count="10" data-suffix="+">0</b><span data-i18n="k022">proyek mandiri &amp; klien</span></div>
-        <div class="stat"><b data-count="2019">0</b><span data-i18n="k023">aktif di GitHub sejak</span></div>
+        <div class="stat reveal"><b data-count="965" data-suffix="+">0</b><span data-i18n="k020">commit di repositori produksi kampus (GitLab UNS)</span></div>
+        <div class="stat reveal"><b data-count="7">0</b><span data-i18n="k021">sistem kampus yang saya kembangkan</span></div>
+        <div class="stat reveal"><b data-count="10" data-suffix="+">0</b><span data-i18n="k022">proyek mandiri &amp; klien</span></div>
+        <div class="stat reveal"><b data-count="2019">0</b><span data-i18n="k023">aktif di GitHub sejak</span></div>
       </div>
     </section>
 
-    <!-- LAYANAN -->
+    <!-- LAYANAN (Warm Ivory) -->
     <section class="section" id="layanan">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="k024">Layanan</p>
-          <h2 data-i18n="k025">Apa yang bisa saya kerjakan untuk Anda</h2>
-          <p data-i18n="k026">Satu orang, dari ide sampai rilis: analisis kebutuhan, pengembangan, deploy, dan dokumentasi.</p>
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="k024">Layanan</p>
+            <h2 data-i18n="k025">Apa yang bisa saya kerjakan <span class="serif-word">untuk Anda</span></h2>
+          </div>
+          <p class="head-desc" data-i18n="k026">Satu orang, dari ide sampai rilis: analisis kebutuhan, pengembangan, deploy, dan dokumentasi.</p>
         </div>
         <div class="cards cards-3">
-          <article class="card reveal"><span class="ico" aria-hidden="true">🧩</span><h3 data-i18n="k027">Sistem Informasi Custom</h3><p data-i18n="k028">Aplikasi berbasis web dengan manajemen pengguna, hak akses (RBAC), laporan, dan dasbor — akademik, administrasi, antrean, hingga rekrutmen.</p></article>
-          <article class="card reveal"><span class="ico" aria-hidden="true">🔌</span><h3 data-i18n="k029">Integrasi API &amp; Sinkronisasi Data</h3><p data-i18n="k030">REST API, SSO SAML, sinkronisasi data antar sistem, dan integrasi dengan layanan pihak ketiga (Feeder PDDikti, Google, Telegram).</p></article>
-          <article class="card reveal"><span class="ico" aria-hidden="true">🌐</span><h3 data-i18n="k031">Web Profil Institusi &amp; Bisnis</h3><p data-i18n="k032">Website profil yayasan, sekolah, klinik, dan UMKM dengan tampilan modern, responsif, dan panel admin yang mudah dipakai.</p></article>
-          <article class="card reveal"><span class="ico" aria-hidden="true">🤖</span><h3 data-i18n="k033">Otomasi &amp; Asisten AI</h3><p data-i18n="k034">Bot Telegram/WhatsApp, pengingat dan kalender otomatis, pembaca dokumen, serta asisten AI pribadi yang aman untuk pekerjaan rutin.</p></article>
-          <article class="card reveal"><span class="ico" aria-hidden="true">🛠️</span><h3 data-i18n="k035">Perbaikan &amp; Pengembangan Lanjutan</h3><p data-i18n="k036">Audit, perbaikan bug, optimasi performa, dan penambahan fitur pada aplikasi PHP/Yii2/Laravel/CodeIgniter yang sudah berjalan.</p></article>
-          <article class="card reveal"><span class="ico" aria-hidden="true">🚀</span><h3 data-i18n="k037">Deploy &amp; DevOps Ringan</h3><p data-i18n="k038">Docker, Apache/Nginx reverse proxy, HTTPS, backup, dan CI sederhana — aplikasi tidak hanya jadi, tetapi juga jalan stabil.</p></article>
+          <article class="card card-featured reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+            <h3 data-i18n="k027">Sistem Informasi Custom</h3>
+            <p data-i18n="k028">Aplikasi berbasis web dengan manajemen pengguna, hak akses (RBAC), laporan, dan dasbor — akademik, administrasi, antrean, hingga rekrutmen.</p>
+          </article>
+          <article class="card reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></span>
+            <h3 data-i18n="k029">Integrasi API &amp; Sinkronisasi Data</h3>
+            <p data-i18n="k030">REST API, SSO SAML, sinkronisasi data antar sistem, dan integrasi dengan layanan pihak ketiga (Feeder PDDikti, Google, Telegram).</p>
+          </article>
+          <article class="card reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <h3 data-i18n="k031">Web Profil Institusi &amp; Bisnis</h3>
+            <p data-i18n="k032">Website profil yayasan, sekolah, klinik, dan UMKM dengan tampilan modern, responsif, dan panel admin yang mudah dipakai.</p>
+          </article>
+          <article class="card reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"/></svg></span>
+            <h3 data-i18n="k033">Otomasi &amp; Asisten AI</h3>
+            <p data-i18n="k034">Bot Telegram/WhatsApp, pengingat dan kalender otomatis, pembaca dokumen, serta asisten AI pribadi yang aman untuk pekerjaan rutin.</p>
+          </article>
+          <article class="card reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+            <h3 data-i18n="k035">Perbaikan &amp; Pengembangan Lanjutan</h3>
+            <p data-i18n="k036">Audit, perbaikan bug, optimasi performa, dan penambahan fitur pada aplikasi PHP/Yii2/Laravel/CodeIgniter yang sudah berjalan.</p>
+          </article>
+          <article class="card reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="6" rx="2"/><rect x="2" y="15" width="20" height="6" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></span>
+            <h3 data-i18n="k037">Deploy &amp; DevOps Ringan</h3>
+            <p data-i18n="k038">Docker, Apache/Nginx reverse proxy, HTTPS, backup, dan CI sederhana — aplikasi tidak hanya jadi, tetapi juga jalan stabil.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- PROYEK -->
-    <section class="section alt" id="proyek">
+    <!-- PROYEK (Deep Charcoal Showcase Band) -->
+    <section class="section dark-band" id="proyek">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="k039">Proyek</p>
-          <h2 data-i18n="k040">Pekerjaan yang sudah saya selesaikan</h2>
-          <p data-i18n="k041">Sistem kampus bersifat internal, jadi kode tidak dipublikasikan dan detail teknis sengaja diringkas. Demo atau penjelasan lebih lanjut tersedia saat diskusi.</p>
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="k039">Proyek</p>
+            <h2 data-i18n="k040">Pekerjaan yang sudah saya <span class="serif-word">selesaikan</span></h2>
+          </div>
+          <p class="head-desc" data-i18n="k041">Sistem kampus bersifat internal, jadi kode tidak dipublikasikan dan detail teknis sengaja diringkas. Demo atau penjelasan lebih lanjut tersedia saat diskusi.</p>
         </div>
 
         <div class="filters reveal" role="group" aria-label="Filter proyek" data-i18n-aria="a4">
@@ -158,20 +239,46 @@
         </div>
 
         <div class="projects" data-projects>
-          <!-- Sistem kampus -->
-          <article class="project reveal" data-cat="kampus">
+          <!-- Unggulan -->
+          <article class="project reveal" data-cat="kampus" data-featured="true">
             <div class="project-top"><span class="pill pill-uns" data-i18n="k047">Sistem Kampus · UNS</span><span class="pill pill-private" data-i18n="k048">Internal</span></div>
             <h3 data-i18n="k049">PDDIKTI-UNS</h3>
             <p data-i18n="k050">Sistem pelaporan data akademik UNS ke PDDikti/Feeder: sinkronisasi mahasiswa, KRS, nilai, dan kelas kuliah, dengan dasbor monitoring, manajemen operator &amp; prodi, serta integrasi beberapa database.</p>
             <p class="metric" data-i18n="k051">865 commit · kontributor utama</p>
             <ul class="tags"><li>PHP</li><li>Yii2</li><li>JavaScript</li><li>MySQL</li><li>Redis</li><li>Docker</li><li>Feeder API</li></ul>
           </article>
-          <article class="project reveal" data-cat="kampus">
+          <article class="project reveal" data-cat="kampus" data-featured="true">
             <div class="project-top"><span class="pill pill-uns" data-i18n="k052">Sistem Kampus · UNS</span><span class="pill pill-private" data-i18n="k053">Internal</span></div>
             <h3 data-i18n="k054">SIAKAD UNS</h3>
             <p data-i18n="k055">Pengembangan fitur dan layanan API sistem informasi akademik untuk portal mahasiswa, dosen, dan orang tua: SSO SAML, antrean notifikasi, aturan akademik, dan integrasi lintas database.</p>
             <ul class="tags"><li>PHP</li><li>Yii2</li><li>SAML SSO</li><li>REST API</li><li>Redis</li><li>Queue</li></ul>
           </article>
+          <article class="project reveal" data-cat="ai" data-featured="true">
+            <div class="project-top"><span class="pill pill-ai" data-i18n="k073">AI &amp; Otomasi</span><span class="pill pill-private" data-i18n="k074">Privat</span></div>
+            <h3 data-i18n="k075">SAFA — Smart Assistant For All</h3>
+            <p data-i18n="k076">Asisten pribadi modular dan aman: memilih model AI otomatis sesuai tugas dan sisa kuota, bot Telegram yang hanya melayani pemilik, tombol persetujuan untuk setiap aksi penting, integrasi Google Calendar &amp; Docs, dan rencana multi-langkah dengan cadangan otomatis.</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Telegram Bot API</li><li>Google API</li><li>OAuth PKCE</li><li data-i18n="k077">Keamanan</li></ul>
+          </article>
+          <article class="project reveal" data-cat="bisnis" data-featured="true">
+            <div class="project-top"><span class="pill pill-biz" data-i18n="k082">Web &amp; Bisnis</span><span class="pill pill-private" data-i18n="k083">Privat</span></div>
+            <h3 data-i18n="k084">Power Smart</h3>
+            <p data-i18n="k085">Aplikasi PWA untuk staf dan manajer: staf menginput customer, manajer menyetujui lewat notifikasi push dan menerbitkan token. Dilengkapi API untuk game WebGL (undian hadiah berbobot stok, antrean global, satu sesi aktif), dasbor superadmin, serta pengerasan keamanan dan backup.</p>
+            <ul class="tags"><li>PHP</li><li>Yii2</li><li>PWA</li><li>Web Push</li><li>REST API</li><li>WebGL</li><li>Docker</li></ul>
+          </article>
+          <article class="project reveal" data-cat="bisnis" data-featured="true">
+            <div class="project-top"><span class="pill pill-biz" data-i18n="k094">Web &amp; Bisnis</span><a class="pill pill-link" href="https://github.com/suryadragn/ypks" target="_blank" rel="noopener" data-i18n="k095">GitHub ↗</a></div>
+            <h3 data-i18n="k096">YPKS — Yayasan Pendidikan Karanganyar Surakarta</h3>
+            <p data-i18n="k097">Portal profil lembaga dengan desain modern (glassmorphism, galeri masonry, animasi saat scroll), manajemen lembaga pendidikan, berita, dan kotak pesan pengunjung.</p>
+            <ul class="tags"><li>PHP</li><li>Yii2</li><li>AdminLTE 3</li><li>MySQL</li></ul>
+          </article>
+          <article class="project reveal" data-cat="bisnis" data-featured="true">
+            <div class="project-top"><span class="pill pill-biz" data-i18n="k098">Web &amp; Bisnis</span><a class="pill pill-link" href="https://github.com/suryadragn/klinik" target="_blank" rel="noopener" data-i18n="k099">GitHub ↗</a></div>
+            <h3 data-i18n="k100">Website Klinik Griya Husada 1</h3>
+            <p data-i18n="k101">Website resmi klinik: profil, layanan, dokter, jadwal, berita, galeri, dan kontak, dengan panel admin praktis untuk mengelola konten.</p>
+            <ul class="tags"><li>Laravel</li><li>Blade</li><li>Docker</li></ul>
+          </article>
+
+          <!-- Proyek lainnya -->
           <article class="project reveal" data-cat="kampus">
             <div class="project-top"><span class="pill pill-uns" data-i18n="k056">Sistem Kampus · UNS</span><span class="pill pill-private" data-i18n="k057">Internal</span></div>
             <h3 data-i18n="k058">KKN UNS</h3>
@@ -196,27 +303,11 @@
             <p data-i18n="k072">Pengembangan aplikasi internal UNS dan layanan API untuk kebutuhan akademik-kemahasiswaan (2025–sekarang).</p>
             <ul class="tags"><li>PHP</li><li>REST API</li><li>JavaScript</li></ul>
           </article>
-
-          <!-- AI & otomasi -->
-          <article class="project reveal" data-cat="ai">
-            <div class="project-top"><span class="pill pill-ai" data-i18n="k073">AI &amp; Otomasi</span><span class="pill pill-private" data-i18n="k074">Privat</span></div>
-            <h3 data-i18n="k075">SAFA — Smart Assistant For All</h3>
-            <p data-i18n="k076">Asisten pribadi modular dan aman: memilih model AI otomatis sesuai tugas dan sisa kuota, bot Telegram yang hanya melayani pemilik, tombol persetujuan untuk setiap aksi penting, integrasi Google Calendar &amp; Docs, dan rencana multi-langkah dengan cadangan otomatis.</p>
-            <ul class="tags"><li>Python</li><li>FastAPI</li><li>Telegram Bot API</li><li>Google API</li><li>OAuth PKCE</li><li data-i18n="k077">Keamanan</li></ul>
-          </article>
           <article class="project reveal" data-cat="ai">
             <div class="project-top"><span class="pill pill-ai" data-i18n="k078">AI &amp; Otomasi</span><a class="pill pill-link" href="https://github.com/suryadragn/ai-cv-evaluator" target="_blank" rel="noopener" data-i18n="k079">GitHub ↗</a></div>
             <h3 data-i18n="k080">AI CV Evaluator</h3>
             <p data-i18n="k081">Mini project evaluasi CV memakai Gemini AI dan pencarian vektor (ChromaDB) di atas Node.js — studi kasus pemrosesan dokumen dengan AI.</p>
             <ul class="tags"><li>Node.js</li><li>Gemini AI</li><li>ChromaDB</li><li>RAG</li></ul>
-          </article>
-
-          <!-- Web & bisnis -->
-          <article class="project reveal" data-cat="bisnis">
-            <div class="project-top"><span class="pill pill-biz" data-i18n="k082">Web &amp; Bisnis</span><span class="pill pill-private" data-i18n="k083">Privat</span></div>
-            <h3 data-i18n="k084">Power Smart</h3>
-            <p data-i18n="k085">Aplikasi PWA untuk staf dan manajer: staf menginput customer, manajer menyetujui lewat notifikasi push dan menerbitkan token. Dilengkapi API untuk game WebGL (undian hadiah berbobot stok, antrean global, satu sesi aktif), dasbor superadmin, serta pengerasan keamanan dan backup.</p>
-            <ul class="tags"><li>PHP</li><li>Yii2</li><li>PWA</li><li>Web Push</li><li>REST API</li><li>WebGL</li><li>Docker</li></ul>
           </article>
           <article class="project reveal" data-cat="bisnis">
             <div class="project-top"><span class="pill pill-biz" data-i18n="k086">Web &amp; Bisnis</span><span class="pill pill-private" data-i18n="k087">Privat</span></div>
@@ -231,18 +322,6 @@
             <ul class="tags"><li>PHP</li><li>Yii2 Advanced</li><li>RBAC</li><li>Queue</li></ul>
           </article>
           <article class="project reveal" data-cat="bisnis">
-            <div class="project-top"><span class="pill pill-biz" data-i18n="k094">Web &amp; Bisnis</span><a class="pill pill-link" href="https://github.com/suryadragn/ypks" target="_blank" rel="noopener" data-i18n="k095">GitHub ↗</a></div>
-            <h3 data-i18n="k096">YPKS — Yayasan Pendidikan Karanganyar Surakarta</h3>
-            <p data-i18n="k097">Portal profil lembaga dengan desain modern (glassmorphism, galeri masonry, animasi saat scroll), manajemen lembaga pendidikan, berita, dan kotak pesan pengunjung.</p>
-            <ul class="tags"><li>PHP</li><li>Yii2</li><li>AdminLTE 3</li><li>MySQL</li></ul>
-          </article>
-          <article class="project reveal" data-cat="bisnis">
-            <div class="project-top"><span class="pill pill-biz" data-i18n="k098">Web &amp; Bisnis</span><a class="pill pill-link" href="https://github.com/suryadragn/klinik" target="_blank" rel="noopener" data-i18n="k099">GitHub ↗</a></div>
-            <h3 data-i18n="k100">Website Klinik Griya Husada 1</h3>
-            <p data-i18n="k101">Website resmi klinik: profil, layanan, dokter, jadwal, berita, galeri, dan kontak, dengan panel admin praktis untuk mengelola konten.</p>
-            <ul class="tags"><li>Laravel</li><li>Blade</li><li>Docker</li></ul>
-          </article>
-          <article class="project reveal" data-cat="bisnis">
             <div class="project-top"><span class="pill pill-biz" data-i18n="k102">Web &amp; Bisnis</span><a class="pill pill-link" href="https://github.com/suryadragn/ourkhanz" target="_blank" rel="noopener" data-i18n="k103">GitHub ↗</a></div>
             <h3 data-i18n="k104">OurKhanz — SIMRS Khanza versi web</h3>
             <p data-i18n="k105">Pendaftaran pasien online dengan kuota real-time, jadwal dokter per tanggal dan spesialisasi, pencarian data pasien, dan tampilan antrean pendaftaran terbaru.</p>
@@ -254,14 +333,18 @@
             <p data-i18n="k109">Platform manajemen konten sekolah berbasis PHP native dengan tampilan modern bergaya glassmorphism.</p>
             <ul class="tags"><li>PHP</li><li>MySQL</li><li>CSS</li></ul>
           </article>
-
-          <!-- Tools -->
           <article class="project reveal" data-cat="tools">
             <div class="project-top"><span class="pill pill-tool" data-i18n="k110">Tools</span><span class="pill pill-private" data-i18n="k111">Privat</span></div>
             <h3 data-i18n="k112">VPN Control</h3>
             <p data-i18n="k113">Aplikasi GUI kecil untuk menyalakan/mematikan Tailscale, Cloudflare WARP, dan SoftEther VPN dari satu jendela, tanpa mengetik perintah manual.</p>
             <ul class="tags"><li>Windows</li><li>GUI</li><li>Otomasi</li></ul>
           </article>
+        </div>
+
+        <div class="projects-more" data-projects-more>
+          <button class="btn btn-dark-ghost" type="button" data-toggle-all aria-expanded="false">
+            <span data-toggle-label data-i18n="k189">Lihat semua proyek (16)</span>
+          </button>
         </div>
       </div>
     </section>
@@ -271,7 +354,7 @@
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow" data-i18n="k114">Keahlian</p>
-          <h2 data-i18n="k115">Teknologi yang saya pakai sehari-hari</h2>
+          <h2 data-i18n="k115">Teknologi yang saya pakai <span class="serif-word">sehari-hari</span></h2>
         </div>
         <div class="skills">
           <div class="skill-group reveal"><h3 data-i18n="k116">Backend &amp; Framework</h3><ul class="tags big"><li>PHP</li><li>Yii2</li><li>Laravel</li><li>CodeIgniter</li><li>Node.js</li><li>Python · FastAPI</li></ul></div>
@@ -289,13 +372,13 @@
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow" data-i18n="k126">Pengalaman &amp; Pendidikan</p>
-          <h2 data-i18n="k127">Latar belakang</h2>
+          <h2 data-i18n="k127">Latar <span class="serif-word">belakang</span></h2>
         </div>
         <ol class="timeline">
           <li class="reveal"><span class="when" data-i18n="k128">2022 — sekarang</span><h3 data-i18n="k129">Web Developer · Universitas Sebelas Maret (UNS)</h3><p data-i18n="k130">Mengembangkan dan merawat sistem akademik dan administrasi kampus: SIAKAD, pelaporan PDDikti/Feeder, KKN, penjadwalan, SPMI. Fokus pada API, sinkronisasi data, keamanan akses, deployment berbasis Docker, serta dokumentasi sprint dan perubahan yang bisa dilacak.</p></li>
           <li class="reveal"><span class="when" data-i18n="k131">2019 — sekarang</span><h3 data-i18n="k132">Freelance &amp; proyek mandiri</h3><p data-i18n="k133">Web profil institusi, website klinik, CMS sekolah, aplikasi pendaftaran pasien, sistem antrean, rekrutmen, dan aplikasi bisnis — dari kebutuhan klien sampai live.</p></li>
+          <li class="reveal"><span class="when">2019 — 2022</span><h3 data-i18n="k191">Senior Programmer · PT. Kanaan Global Indonesia</h3><p data-i18n="k192">Mengembangkan sistem IT Inventory (akuntansi, dokumen kepabeanan ekspor–impor, dan alur barang dari gudang hingga pengiriman/shipping), aplikasi Timer Cutting, serta PWA untuk manajemen HRD.</p></li>
           <li class="reveal"><span class="when">2015 — 2019</span><h3 data-i18n="k134">DIII Teknik Informatika · Universitas Sebelas Maret</h3><p data-i18n="k135">Gelar A.Md.Kom.</p></li>
-          <li class="reveal"><span class="when">2012 — 2015</span><h3 data-i18n="k136">SMA Negeri 1 Karanganyar</h3></li>
         </ol>
       </div>
     </section>
@@ -305,13 +388,13 @@
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow" data-i18n="k137">Cara kerja</p>
-          <h2 data-i18n="k138">Jelas dari awal sampai serah terima</h2>
+          <h2 data-i18n="k138">Jelas dari awal sampai <span class="serif-word">serah terima</span></h2>
         </div>
         <ol class="steps">
-          <li class="reveal"><b>1</b><h3 data-i18n="k139">Diskusi</h3><p data-i18n="k140">Ceritakan kebutuhan dan target. Saya bantu merapikan lingkup supaya realistis.</p></li>
-          <li class="reveal"><b>2</b><h3 data-i18n="k141">Penawaran &amp; jadwal</h3><p data-i18n="k142">Estimasi waktu dan biaya tertulis, dibagi per tahap.</p></li>
-          <li class="reveal"><b>3</b><h3 data-i18n="k143">Pengembangan bertahap</h3><p data-i18n="k144">Kemajuan dilaporkan per sprint, dengan demo agar arah selalu sesuai.</p></li>
-          <li class="reveal"><b>4</b><h3 data-i18n="k145">Rilis &amp; dukungan</h3><p data-i18n="k146">Deploy, dokumentasi, dan masa dukungan setelah serah terima.</p></li>
+          <li class="reveal"><b class="step-num">01</b><h3 data-i18n="k139">Diskusi</h3><p data-i18n="k140">Ceritakan kebutuhan dan target. Saya bantu merapikan lingkup supaya realistis.</p></li>
+          <li class="reveal"><b class="step-num">02</b><h3 data-i18n="k141">Penawaran &amp; jadwal</h3><p data-i18n="k142">Estimasi waktu dan biaya tertulis, dibagi per tahap.</p></li>
+          <li class="reveal"><b class="step-num">03</b><h3 data-i18n="k143">Pengembangan bertahap</h3><p data-i18n="k144">Kemajuan dilaporkan per sprint, dengan demo agar arah selalu sesuai.</p></li>
+          <li class="reveal"><b class="step-num">04</b><h3 data-i18n="k145">Rilis &amp; dukungan</h3><p data-i18n="k146">Deploy, dokumentasi, dan masa dukungan setelah serah terima.</p></li>
         </ol>
       </div>
     </section>
@@ -319,19 +402,26 @@
     <!-- TIM -->
     <section class="section alt" id="tim">
       <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="k176">Tim</p>
-          <h2 data-i18n="k177">Tiga tim tempat saya berkarya</h2>
-          <p data-i18n="k178">Proyek besar tidak dikerjakan sendirian. Sistem akademik kampus, teknologi, dan kreatif berjalan di tiga tim yang saling melengkapi.</p>
+        <div class="section-head split-head reveal">
+          <div>
+            <p class="eyebrow" data-i18n="k176">Tim</p>
+            <h2 data-i18n="k177">Tiga tim tempat saya <span class="serif-word">berkarya</span></h2>
+          </div>
+          <p class="head-desc" data-i18n="k178">Proyek besar tidak dikerjakan sendirian. Sistem akademik kampus, teknologi, dan kreatif berjalan di tiga tim yang saling melengkapi.</p>
         </div>
         <div class="cards team-grid">
-          <article class="card team reveal">
-            <span class="ico" aria-hidden="true">🎓</span>
-            <h3 data-i18n="k185">Tim Pengelola Sistem Akademik dan Kemahasiswaan</h3>
-            <p class="team-kind" data-i18n="k186">Direktorat Teknologi Informasi dan Komunikasi, Universitas Sebelas Maret</p>
+          <article class="card team team-featured reveal">
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+            <div class="team-head-copy">
+              <h3 data-i18n="k185">Tim Pengelola Sistem Akademik dan Kemahasiswaan</h3>
+              <p class="team-kind" data-i18n="k186">Direktorat Teknologi Informasi dan Komunikasi, Universitas Sebelas Maret</p>
+            </div>
           </article>
-          <article class="card team reveal">
-            <span class="ico" aria-hidden="true">💻</span>
+          <article class="card team card-featured reveal">
+            <div class="team-top-row">
+              <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+              <a class="team-ext" href="https://utopiacodelabs.my.id/" target="_blank" rel="noopener">utopiacodelabs.my.id ↗</a>
+            </div>
             <h3>Utopia Code Labs</h3>
             <p class="team-kind" data-i18n="k179">IT &amp; Software</p>
             <ul class="team-members">
@@ -340,7 +430,7 @@
             </ul>
           </article>
           <article class="card team reveal">
-            <span class="ico" aria-hidden="true">🎨</span>
+            <span class="ico" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></span>
             <h3>Imagins Creative</h3>
             <p class="team-kind" data-i18n="k181">Kreatif</p>
             <ul class="team-members">
@@ -359,13 +449,13 @@
       <div class="wrap contact-grid">
         <div class="reveal">
           <p class="eyebrow" data-i18n="k147">Kontak</p>
-          <h2 data-i18n="k148">Punya proyek? Mari bicara.</h2>
+          <h2 data-i18n="k148">Punya proyek? <span class="serif-word">Mari bicara.</span></h2>
           <p data-i18n="k149">Ceritakan singkat kebutuhan Anda — web profil, sistem informasi, integrasi API, atau otomasi. Saya balas dengan pertanyaan lanjutan dan estimasi.</p>
           <ul class="contact-list">
             <li><span data-i18n="k150">Telegram</span><a href="https://t.me/suryaisme" target="_blank" rel="noopener">@suryaisme</a></li>
-            <li><span data-i18n="k151">Email</span><a href="mailto:suryaism07@gmail.com" data-i18n="k152">suryaism07@gmail.com</a></li>
+            <li><span data-i18n="k151">Email</span><a href="mailto:miracle@suryaism.my.id" data-i18n="k152">miracle@suryaism.my.id</a></li>
             <li><span data-i18n="k155">Instagram</span><a href="https://www.instagram.com/_suryaism" target="_blank" rel="noopener" data-i18n="k156">@_suryaism</a></li>
-            <li><span data-i18n="k157">Lokasi</span><b data-i18n="k158">Karanganyar, Jawa Tengah · remote ke seluruh Indonesia</b></li>
+            <li><span data-i18n="k157">Lokasi</span><b data-i18n="k158">Karanganyar, Jawa Tengah · remote (Indonesia &amp; global)</b></li>
           </ul>
         </div>
         <form class="form reveal" data-tg-form novalidate>
@@ -382,7 +472,7 @@
             </select>
           </label>
           <label><span data-i18n="k174">Ceritakan kebutuhan</span><textarea name="pesan" rows="4" required maxlength="800" placeholder="Apa yang ingin dibuat, untuk siapa, dan target waktunya?" data-i18n-ph="ph2"></textarea></label>
-          <button class="btn btn-primary" type="submit" data-i18n="k167">Kirim lewat Telegram</button>
+          <button class="btn btn-ink" type="submit"><span data-i18n="k167">Kirim lewat Telegram</span> <span aria-hidden="true">→</span></button>
           <p class="hint" data-i18n="k168">Tombol ini menyalin pesan Anda lalu membuka Telegram; tempel pesannya di chat. Tidak ada data yang disimpan di situs ini.</p>
           <p class="hint form-status" data-form-status role="status" aria-live="polite"></p>
         </form>
@@ -397,9 +487,12 @@
     </div>
   </footer>
 
-  <a class="tg-float" href="https://t.me/suryaisme" target="_blank" rel="noopener" aria-label="Chat Telegram" data-i18n="k170">Telegram</a>
+  <a class="tg-float" href="https://t.me/suryaisme" target="_blank" rel="noopener" aria-label="Chat Telegram">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+    <span data-i18n="k170">Telegram</span>
+  </a>
 
-  <script src="./assets/js/i18n.js?v=12"></script>
-  <script src="./assets/js/script.js?v=12"></script>
+  <script src="./assets/js/i18n.js?v=15"></script>
+  <script src="./assets/js/script.js?v=15"></script>
 </body>
 </html>

@@ -11,7 +11,6 @@
   var TG_URL = "https://t.me/suryaisme";
   var lang = "id";
 
-  // Crawler tetap melihat bahasa Indonesia (bahasa utama situs), tidak ikut deteksi bahasa mesin.
   var isBot = /bot|crawl|spider|slurp|lighthouse|facebookexternalhit|preview/i.test(navigator.userAgent || "");
 
   function detectLang() {
@@ -49,7 +48,6 @@
       });
     });
 
-    var meta = { title: document.title, desc: "", ogTitle: "", ogDesc: "" };
     if (!applyLang.base) {
       applyLang.base = {
         title: document.title,
@@ -58,7 +56,7 @@
         ogDesc: (document.querySelector('meta[property="og:description"]') || {}).content || ""
       };
     }
-    meta = applyLang.base;
+    var meta = applyLang.base;
     document.title = tr("meta_title", meta.title);
     setMeta('meta[name="description"]', "content", tr("meta_desc", meta.desc));
     setMeta('meta[property="og:title"]', "content", tr("og_title", meta.ogTitle));
@@ -71,6 +69,7 @@
       sw.setAttribute("aria-label", lang === "en" ? "Language: English (switch to Indonesian)" : "Bahasa: Indonesia (ganti ke Inggris)");
       sw.classList.toggle("is-en", lang === "en");
     }
+    updateToggleLabel();
   }
 
   var langSwitch = document.querySelector("[data-lang-toggle]");
@@ -82,17 +81,14 @@
     });
   }
 
-  // ============================== Tema (terang/gelap) ==============================
+  // ============================== Tema (default: Editorial Warm Light) ==============================
   var savedTheme = safeGet("theme");
-  var prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
-  applyTheme(savedTheme || (prefersLight ? "light" : "dark"));
+  applyTheme(savedTheme || "light");
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
-    var icon = document.querySelector("[data-theme-icon]");
-    if (icon) { icon.textContent = theme === "dark" ? "☾" : "☀"; }
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) { meta.setAttribute("content", theme === "dark" ? "#0b1020" : "#f6f8ff"); }
+    if (meta) { meta.setAttribute("content", theme === "dark" ? "#111214" : "#faf9f6"); }
   }
 
   var themeBtn = document.querySelector("[data-theme-toggle]");
@@ -104,9 +100,33 @@
     });
   }
 
-  // ============================== Navigasi ==============================
+  // ============================== Navigasi + Progress Bar + Active Link ==============================
   var nav = document.querySelector("[data-nav]");
-  function onScroll() { if (nav) { nav.classList.toggle("is-scrolled", window.scrollY > 8); } }
+  var progressBar = document.querySelector("[data-progress]");
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.menu a[href^="#"]'));
+  var trackedSections = navLinks
+    .map(function (a) { return document.querySelector(a.getAttribute("href")); })
+    .filter(Boolean);
+
+  function onScroll() {
+    var y = window.scrollY || 0;
+    if (nav) { nav.classList.toggle("is-scrolled", y > 8); }
+    if (progressBar) {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var ratio = max > 0 ? Math.min(Math.max(y / max, 0), 1) : 0;
+      progressBar.style.transform = "scaleX(" + ratio.toFixed(4) + ")";
+    }
+    var currentId = "";
+    if (y >= 120) {
+      var offset = y + 140;
+      trackedSections.forEach(function (sec) {
+        if (sec.offsetTop <= offset) { currentId = sec.id; }
+      });
+    }
+    navLinks.forEach(function (a) {
+      a.classList.toggle("is-current", a.getAttribute("href") === "#" + currentId);
+    });
+  }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
@@ -122,27 +142,74 @@
     });
   }
 
-  // ============================== Filter proyek ==============================
+  // ============================== Filter Proyek & Toggle Semua ==============================
   var chips = document.querySelectorAll("[data-filter]");
-  var projects = document.querySelectorAll("[data-projects] .project");
+  var projects = Array.prototype.slice.call(document.querySelectorAll("[data-projects] .project"));
+  var moreWrap = document.querySelector("[data-projects-more]");
+  var toggleAllBtn = document.querySelector("[data-toggle-all]");
+  var toggleLabel = document.querySelector("[data-toggle-label]");
+  var activeFilter = "all";
+  var showAll = false;
+
+  function updateToggleLabel() {
+    if (!toggleLabel || !toggleAllBtn) { return; }
+    toggleAllBtn.setAttribute("aria-expanded", String(showAll));
+    if (showAll) {
+      toggleLabel.textContent = tr("k190", "Tampilkan proyek unggulan saja");
+    } else {
+      toggleLabel.textContent = tr("k189", "Lihat semua proyek (" + projects.length + ")");
+    }
+  }
+
+  function renderProjects(animate) {
+    var visibleIndex = 0;
+    projects.forEach(function (p) {
+      var matchesCat = activeFilter === "all" || p.getAttribute("data-cat") === activeFilter;
+      var isFeatured = p.getAttribute("data-featured") === "true";
+      var shouldShow = activeFilter === "all" ? (showAll || isFeatured) : matchesCat;
+      p.hidden = !shouldShow;
+      if (shouldShow && animate) {
+        p.classList.add("in");
+        p.classList.remove("is-entering");
+        void p.offsetWidth;
+        p.style.animationDelay = Math.min(visibleIndex * 40, 240) + "ms";
+        p.classList.add("is-entering");
+        visibleIndex += 1;
+      }
+    });
+    if (moreWrap) {
+      moreWrap.hidden = activeFilter !== "all";
+    }
+    updateToggleLabel();
+  }
+
   chips.forEach(function (chip) {
     chip.addEventListener("click", function () {
-      var filter = chip.getAttribute("data-filter");
+      activeFilter = chip.getAttribute("data-filter") || "all";
       chips.forEach(function (c) { c.classList.toggle("is-active", c === chip); });
-      projects.forEach(function (p) {
-        p.hidden = !(filter === "all" || p.getAttribute("data-cat") === filter);
-      });
+      renderProjects(true);
     });
   });
 
-  // ============================== Animasi ==============================
-  var revealEls = document.querySelectorAll(".reveal");
+  if (toggleAllBtn) {
+    toggleAllBtn.addEventListener("click", function () {
+      showAll = !showAll;
+      renderProjects(true);
+    });
+  }
+  renderProjects(false);
+
+  // ============================== Quiet-Luxury Staggered Reveal ==============================
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
+      var batch = entries.filter(function (entry) { return entry.isIntersecting; });
+      batch.forEach(function (entry, idx) {
+        entry.target.style.setProperty("--delay", Math.min(idx * 55, 220) + "ms");
+        entry.target.classList.add("in");
+        io.unobserve(entry.target);
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
     revealEls.forEach(function (el) { io.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add("in"); });
@@ -153,11 +220,11 @@
     var target = parseInt(el.getAttribute("data-count"), 10);
     var suffix = el.getAttribute("data-suffix") || "";
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || target > 1900) { el.textContent = target + suffix; return; } // tahun: tampil langsung
+    if (reduce || target > 1900) { el.textContent = target + suffix; return; }
     var start = null;
     function step(ts) {
       if (start === null) { start = ts; }
-      var progress = Math.min((ts - start) / 1100, 1);
+      var progress = Math.min((ts - start) / 1000, 1);
       el.textContent = Math.round(target * (1 - Math.pow(1 - progress, 3))) + suffix;
       if (progress < 1) { requestAnimationFrame(step); }
     }
@@ -168,14 +235,13 @@
       entries.forEach(function (entry) {
         if (entry.isIntersecting) { runCount(entry.target); co.unobserve(entry.target); }
       });
-    }, { threshold: 0.5 });
+    }, { threshold: 0.4 });
     counters.forEach(function (el) { co.observe(el); });
   } else {
     counters.forEach(runCount);
   }
 
   // ============================== Form → Telegram ==============================
-  // Tautan Telegram tidak andal mengisi pesan otomatis, jadi pesan disalin dulu lalu chat dibuka.
   var form = document.querySelector("[data-tg-form]");
   if (form) {
     var status = form.querySelector("[data-form-status]");
@@ -209,6 +275,5 @@
   var year = document.querySelector("[data-year]");
   if (year) { year.textContent = String(new Date().getFullYear()); }
 
-  // Terakhir: terapkan bahasa (setelah semua elemen siap)
   applyLang(detectLang());
 })();

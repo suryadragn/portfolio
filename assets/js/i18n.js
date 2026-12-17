@@ -20,11 +20,11 @@ window.I18N = {
     /* nav + hero */
     k001: "Services", k002: "Projects", k003: "Skills", k004: "Experience", k005: "Contact",
     k006: "Discuss a project",
-    k007: 'Web developer who builds <span class="grad">systems people actually use.</span>',
+    k007: 'Web developer who builds systems <span class="serif-accent">people actually use.</span>',
     k008: "I'm <strong>Adhimukti Surya Anindyajati</strong> (suryaism) — a web developer in Karanganyar, Central Java. Day to day I maintain and build campus-scale academic systems; beyond that I make company websites, business apps, and API integrations for clients. Clean, documented, and ready to use.",
     k009: "Start a project discussion", k010: "See projects",
     k011: "D3 Informatics Engineering graduate (UNS)",
-    k012: "Fast replies on Telegram", k013: "Remote across Indonesia",
+    k012: "Fast replies on Telegram", k013: "Remote · worldwide",
     k015: "backend &amp; information systems", k017: "system integration", k018: "Docker · CI · Documentation", k019: "clean deployments",
 
     /* stats */
@@ -34,7 +34,7 @@ window.I18N = {
     k023: "active on GitHub since",
 
     /* layanan */
-    k024: "Services", k025: "What I can build for you",
+    k024: "Services", k025: 'What I can build <span class="serif-word">for you</span>',
     k026: "One person, from idea to release: requirements, development, deployment, and documentation.",
     k027: "Custom Information Systems",
     k028: "Web applications with user management, access control (RBAC), reports, and dashboards — academic, administration, queues, up to recruitment.",
@@ -50,7 +50,7 @@ window.I18N = {
     k038: "Docker, Apache/Nginx reverse proxy, HTTPS, backups, and simple CI — an app that isn't just built but runs reliably.",
 
     /* proyek */
-    k039: "Projects", k040: "Work I've delivered",
+    k039: "Projects", k040: 'Work I\'ve <span class="serif-word">delivered</span>',
     k041: "Campus systems are internal, so the code isn't published and technical details are intentionally summarized. A demo or further explanation is available during discussion.",
     k042: "All", k043: "Campus Systems (UNS)", k044: "Web &amp; Business", k045: "AI &amp; Automation",
     k047: "Campus System · UNS", k048: "Internal",
@@ -97,14 +97,14 @@ window.I18N = {
     k113: "A small GUI app that switches Tailscale, Cloudflare WARP, and SoftEther VPN on or off from one window — no typing commands.",
 
     /* keahlian */
-    k114: "Skills", k115: "Technologies I use daily",
+    k114: "Skills", k115: 'Technologies I use <span class="serif-word">daily</span>',
     k116: "Backend &amp; Frameworks", k119: "Integration &amp; Security",
     k121: "Working style",
     k122: "Sprints &amp; roadmap", k123: "Documentation (SDD, changelog)",
     k124: "Security review", k125: "Backup &amp; rollback",
 
     /* pengalaman */
-    k126: "Experience &amp; Education", k127: "Background",
+    k126: "Experience &amp; Education", k127: 'Back<span class="serif-word">ground</span>',
     k128: "2022 — present",
     k129: "Web Developer · Sebelas Maret University (UNS)",
     k130: "Developing and maintaining the university's academic and administration systems: SIAKAD, PDDikti/Feeder reporting, KKN, scheduling, SPMI. Focus on APIs, data synchronization, access security, Docker-based deployment, and sprint and change documentation that stays traceable.",
@@ -113,20 +113,19 @@ window.I18N = {
     k133: "Institution websites, clinic websites, school CMS, patient registration apps, queue systems, recruitment, and business apps — from client needs to go-live.",
     k134: "D3 Informatics Engineering · Sebelas Maret University",
     k135: "Degree: A.Md.Kom.",
-    k136: "State Senior High School 1 Karanganyar",
 
     /* cara kerja */
-    k137: "How I work", k138: "Clear from start to handover",
+    k137: "How I work", k138: 'Clear from start to <span class="serif-word">handover</span>',
     k139: "Discuss", k140: "Tell me your needs and goals. I'll help shape a scope that is realistic.",
     k141: "Proposal &amp; schedule", k142: "A written estimate of time and cost, split into phases.",
     k143: "Phased development", k144: "Progress is reported per sprint, with demos so the direction always matches.",
     k145: "Release &amp; support", k146: "Deployment, documentation, and a support period after handover.",
 
     /* kontak */
-    k147: "Contact", k148: "Got a project? Let's talk.",
+    k147: "Contact", k148: 'Got a project? <span class="serif-word">Let\'s talk.</span>',
     k149: "Briefly tell me what you need — a company website, an information system, API integration, or automation. I'll reply with follow-up questions and an estimate.",
     k151: "Email", k157: "Location",
-    k158: "Karanganyar, Central Java · remote across Indonesia",
+    k158: "Karanganyar, Central Java · remote worldwide",
     k159: "Send a message via Telegram",
     k160: "Name", k173: "Project type", k174: "Describe your needs",
     k161: "Company profile website", k162: "Custom information system",
@@ -138,7 +137,7 @@ window.I18N = {
     k171: "Skip to content",
     k172: "Open for freelance projects",
     k175: "Adhimukti Surya Anindyajati (suryaism). Built with HTML, CSS, and a little JavaScript.",
-    k176: "Team", k177: "Three teams I work with",
+    k176: "Team", k177: 'Three teams I <span class="serif-word">work with</span>',
     k178: "Big projects are not built alone. Campus academic systems, technology and creative work run in three teams that complement each other.",
     k179: "IT & Software", k181: "Creative",
     k182: "Interior Design & 3D Artist", k183: "2D & 3D Artist", k184: "Game Development",
@@ -147,6 +146,10 @@ window.I18N = {
     k186: "Directorate of Information and Communication Technology, Universitas Sebelas Maret",
     tg_copied: "Message copied. Paste it in the Telegram chat that just opened.",
     tg_manual: "Open Telegram and send your message there. (It could not be copied automatically.)",
-    tg_form: "Hello Surya, I am {nama}.\nProject type: {jenis}\n\n{pesan}"
+    tg_form: "Hello Surya, I am {nama}.\nProject type: {jenis}\n\n{pesan}",
+    k189: "View all projects (16)",
+    k190: "Show featured projects only",
+    k191: "Senior Programmer · PT. Kanaan Global Indonesia",
+    k192: "Built an IT Inventory system covering accounting, export–import customs documentation, and end-to-end warehouse-to-shipping workflows, alongside a Timer Cutting app and a PWA for HRD management."
   }
 };
