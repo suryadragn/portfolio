@@ -98,10 +98,9 @@ window.I18N = {
 
     /* keahlian */
     k114: "Skills", k115: 'Technologies I use <span class="serif-word">daily</span>',
-    k116: "Backend &amp; Frameworks", k119: "Integration &amp; Security",
-    k121: "Working style",
-    k122: "Sprints &amp; roadmap", k123: "Documentation (SDD, changelog)",
-    k124: "Security review", k125: "Backup &amp; rollback",
+    k116: "Backend &amp; Frameworks", k118: "Data &amp; Storage",
+    k119: "Integration &amp; Security", k120: "DevOps &amp; Infrastructure",
+    k121: "AI, Automation &amp; Media",
 
     /* pengalaman */
     k126: "Experience &amp; Education", k127: 'Back<span class="serif-word">ground</span>',
